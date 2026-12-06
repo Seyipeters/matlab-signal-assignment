@@ -66,10 +66,9 @@ The script determines its own folder and saves each image beside the MATLAB file
 ## Task 6: Responsible Use of AI
 
 **AI Tool Used:**
-GitHub Copilot using VS Code
+ChatGPT
 
-**Prompt:**
-"Create MATLAB code for the Lecture 01 signal assignment: generate a 1-second 5 Hz sine wave, compare 2/5/10 Hz frequencies, compare amplitudes 0.5/1/2, add 0.3 random noise, save the required PNG figures, and include README answers."
+ChatGPT was used to get codes for the MATLAB assignment.
 
 **What AI Suggested:**
 MATLAB code using a 1000 Hz sampling frequency, `subplot`, `grid on`, labels and titles, `rng(1)` for reproducible noise, and `print(..., '-dpng')` for figure export.
